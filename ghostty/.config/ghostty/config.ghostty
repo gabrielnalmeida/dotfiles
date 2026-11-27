@@ -3,6 +3,7 @@ theme = Vesper
 
 # Term
 # term = xterm-256color
+shell-integration-features = ssh-env,ssh-terminfo
 
 # Janela
 window-width = 120
